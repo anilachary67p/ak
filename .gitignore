@@ -1,5 +1,24 @@
+# Dependencies
+node_modules/
+vendor/
+.pnpm-store/
+
+# Build
+dist/
+dist-ssr/
+build/
+coverage/
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+.cache/
+target/
+out/
+*.tsbuildinfo
+
 # Logs
-logs
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -7,37 +26,53 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Environment
+.env
+.env.*
+!.env.example
 *.local
 
-# Editor
+# Editor / IDE (keep shared settings)
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
-.idea
-.DS_Store
+.idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+*.swp
+*.swo
 
-# Env
-.env
-.env.*
-!.env.example
-
-# TypeScript
-*.tsbuildinfo
+# OS
+.DS_Store
+Thumbs.db
 
 # Python venv (legacy tooling)
 .venv/
+__pycache__/
+*.pyc
 
-# Prettier / coverage
-coverage/
+# Infrastructure
+.terraform/
+.terragrunt-cache/
+*.tfstate
+*.tfstate.*
+
+# Caches / tooling
 .prettiercache
+.scannerwork/
+
+# Binary / Generated
+*.zip
+*.tar
+*.gz
+*.7z
+*.exe
+*.dll
+*.so
+*.dylib
 
 # Local resume copies (canonical copy lives in public/)
 /Anil_Kumar_P_*.pdf
